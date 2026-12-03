@@ -13,10 +13,7 @@ from .models import AdoptionRequest, Animal
 
 
 class ReadableEmailMessage(EmailMessage):
-    """Кастомный класс письма, который не шифрует русский текст.
-
-    Удалить в релизе.
-    """
+    """Кастомный класс письма, который не шифрует русский текст."""
 
     def message(self):
         msg = super().message()

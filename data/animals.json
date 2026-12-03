@@ -1,0 +1,98 @@
+{
+  "animals": [
+    {
+      "name": "Барсик",
+      "slug": "barsik",
+      "species": "cat",
+      "breed": "Сибирская",
+      "gender": "male",
+      "birth_date": "2023-05-12",
+      "arrival_date": "2024-01-15",
+      "status": "shelter",
+      "adoption_date": null,
+      "bio": "Ласковый и спокойный кот с пушистым хвостом. Обожает мурчать на коленях и спать на подоконнике.",
+      "requests": [
+        {
+          "name": "Анна Смирнова",
+          "phone": "+7 (999) 123-45-67",
+          "email": "anna@example.com",
+          "comment": "Хотим приехать познакомиться в субботу днем.",
+          "is_processed": false
+        }
+      ]
+    },
+    {
+      "name": "Рекс",
+      "slug": "reks",
+      "species": "dog",
+      "breed": "Немецкая овчарка (метис)",
+      "gender": "male",
+      "birth_date": "2022-03-10",
+      "arrival_date": "2023-11-02",
+      "status": "shelter",
+      "adoption_date": null,
+      "bio": "Умный, преданный и активный пес. Знает базовые команды, отлично подойдет для проживания в частном доме.",
+      "requests": []
+    },
+    {
+      "name": "Мурка",
+      "slug": "murka",
+      "species": "cat",
+      "breed": "Британская короткошерстная",
+      "gender": "female",
+      "birth_date": "2024-02-01",
+      "arrival_date": "2024-06-20",
+      "status": "adopted",
+      "adoption_date": "2024-09-14",
+      "bio": "Независимая, но очень любопытная кошечка. Уже нашла свою любящую семью!",
+      "requests": [
+        {
+          "name": "Иван Петров",
+          "phone": "+7 (916) 555-44-33",
+          "email": "ivan.petrov@example.com",
+          "comment": "Забираем домой!",
+          "is_processed": true
+        }
+      ]
+    },
+    {
+      "name": "Кеша",
+      "slug": "kesha",
+      "species": "bird",
+      "breed": "Волнистый попугай",
+      "gender": "male",
+      "birth_date": "2024-08-15",
+      "arrival_date": "2025-01-10",
+      "status": "shelter",
+      "adoption_date": null,
+      "bio": "Веселый пернатый болтун. Любит зеркальца и свежие яблоки.",
+      "requests": []
+    },
+    {
+      "name": "Пушок",
+      "slug": "pushok",
+      "species": "rodent",
+      "breed": "Декоративный кролик",
+      "gender": "male",
+      "birth_date": "2024-11-05",
+      "arrival_date": "2025-02-01",
+      "status": "shelter",
+      "adoption_date": null,
+      "bio": "Тихий и аккуратный кролик. Приучен к лотку, обожает морковку и сено.",
+      "requests": []
+    },
+    {
+      "name": "Луна",
+      "slug": "luna",
+      "species": "dog",
+      "breed": "Дворняжка",
+      "gender": "female",
+      "birth_date": "2025-09-01",
+      "arrival_date": "2025-11-12",
+      "status": "shelter",
+      "adoption_date": null,
+      "bio": "Озорной щенок с большими ушами. Очень тянется к людям и любит играть с мячиком.",
+      "requests": []
+    }
+  ]
+}
