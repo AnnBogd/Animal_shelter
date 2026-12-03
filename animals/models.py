@@ -75,6 +75,7 @@ class Animal(models.Model):
     class Meta:
         verbose_name = 'животное'
         verbose_name_plural = 'животные'
+        ordering = ['-arrival_date', 'id']
 
     def _declension(self, age, one, two, five):
         """Подобрать склонение для возраста животного.
